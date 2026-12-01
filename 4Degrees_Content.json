@@ -1,0 +1,1336 @@
+{
+  "version": "4.0",
+  "date": "2026-11-30",
+  "board": [
+    "Learning Launch",
+    "Real Estate",
+    "Chance",
+    "Construction",
+    "School Supplies",
+    "University",
+    "Retail",
+    "Challenge",
+    "Sales & Marketing",
+    "Business Management",
+    "Jail and Just Visiting",
+    "Fashion",
+    "Career Guidance",
+    "Graphic Design",
+    "Media",
+    "Research Centre",
+    "Logistics",
+    "Chance",
+    "Automotive",
+    "Aviation Management",
+    "Community Meetup",
+    "Healthcare",
+    "Challenge",
+    "Psychology",
+    "Biotechnology",
+    "Workplace",
+    "Education",
+    "Law",
+    "Job Help Centre",
+    "Public Administration",
+    "Go to Jail",
+    "Accounting",
+    "Banking & Finance",
+    "Chance",
+    "Economics",
+    "Training Institute",
+    "Challenge",
+    "Engineering",
+    "Travel Supplies",
+    "Technology"
+  ],
+  "main_cards": [
+    {
+      "id": "RE-00",
+      "name": "Real Estate",
+      "hook": "Helps people find homes and shops, and look after them.",
+      "reference": "Real-estate teams work with buildings and land, helping people use and look after spaces. For example, they may help manage an apartment building or estimate a shop’s value. Explore: Property management; Valuation."
+    },
+    {
+      "id": "CON-00",
+      "name": "Construction",
+      "hook": "Builds houses, schools and bridges from a plan.",
+      "reference": "Construction teams turn plans into buildings and other structures. They coordinate designs, materials, and safe site work, such as building a new school. Explore: Structural design; Site management."
+    },
+    {
+      "id": "RET-00",
+      "name": "Retail",
+      "hook": "Runs the shops where you buy what you need.",
+      "reference": "Retail teams help people find and buy everyday goods. They organise products and daily shop work, like keeping notebooks available at a neighbourhood store. Explore: Merchandising; Store operations."
+    },
+    {
+      "id": "SM-00",
+      "name": "Sales & Marketing",
+      "hook": "Tells people about cool things they might want.",
+      "reference": "These teams learn what customers need and explain products or services clearly. A local shop might use their help to introduce a new bicycle. Explore: Digital marketing; Market research; Sales strategy."
+    },
+    {
+      "id": "BM-00",
+      "name": "Business Management",
+      "hook": "The team captain of a business.",
+      "reference": "Business managers organise people, resources, and daily work. They may help a tiffin service plan its tasks and support its team. Explore: Entrepreneurship; Human resources; Operations."
+    },
+    {
+      "id": "FAS-00",
+      "name": "Fashion",
+      "hook": "Designs the clothes people wear.",
+      "reference": "Fashion teams create and combine clothing, fabrics, and styles. They might design a kurta print or choose outfits for a play. Explore: Textile design; Fashion styling."
+    },
+    {
+      "id": "GD-00",
+      "name": "Graphic Design",
+      "hook": "Makes posters, logos and pictures that explain ideas.",
+      "reference": "Graphic designers use pictures, type, and layout to communicate ideas. They might make a clear school poster or an easy-to-use app screen. Explore: Brand design; UX design; Illustration."
+    },
+    {
+      "id": "MED-00",
+      "name": "Media",
+      "hook": "Tells stories with news, photos and videos.",
+      "reference": "Media teams gather information and create stories for audiences. They might report on a local event or make a short documentary. Explore: Journalism; Video production; Public relations."
+    },
+    {
+      "id": "LOG-00",
+      "name": "Logistics",
+      "hook": "Gets every parcel to the right door on time.",
+      "reference": "Logistics teams organise the movement and storage of goods. They help books travel from a printer to schools and shops. Explore: Supply chain; Warehousing."
+    },
+    {
+      "id": "AUTO-00",
+      "name": "Automotive",
+      "hook": "Builds and fixes cars, buses and bikes.",
+      "reference": "Automotive teams work on vehicles and how they are made. They might design a bus, build vehicle parts, or improve electric transport. Explore: Electric vehicles; Vehicle design; Manufacturing."
+    },
+    {
+      "id": "AV-00",
+      "name": "Aviation Management",
+      "hook": "Keeps airports and planes running on time.",
+      "reference": "Aviation-management teams organise air-travel services. They help plan flights and coordinate airport activities so people and resources are in the right places. Explore: Airport operations; Airline planning."
+    },
+    {
+      "id": "HC-00",
+      "name": "Healthcare",
+      "hook": "Helps sick people get better and keeps everyone healthy.",
+      "reference": "Healthcare involves many roles supporting people’s health and care. Some work with communities, some with hospital equipment, and others organise services. Explore: Public health; Medical imaging; Hospital management."
+    },
+    {
+      "id": "PSY-00",
+      "name": "Psychology",
+      "hook": "Helps people understand their thoughts and feelings.",
+      "reference": "Psychology explores thoughts, feelings, and behaviour. People in this field may study memory or provide trained support for difficulties. Explore: Counselling; Cognitive psychology."
+    },
+    {
+      "id": "BIO-00",
+      "name": "Biotechnology",
+      "hook": "Uses tiny living things to make better food and medicine.",
+      "reference": "Biotechnology uses knowledge about living things to investigate problems and develop useful processes. Teams may study inherited traits or food fermentation. Explore: Genetics; Food biotechnology; Bioinformatics."
+    },
+    {
+      "id": "EDU-00",
+      "name": "Education",
+      "hook": "Helps people learn new things.",
+      "reference": "Education teams help people learn and plan useful learning experiences. They might teach a class or organise the sequence of science lessons. Explore: Teaching; Curriculum design."
+    },
+    {
+      "id": "LAW-00",
+      "name": "Law",
+      "hook": "Knows the rules and helps keep things fair.",
+      "reference": "Legal professionals work with rules, rights, and responsibilities. They might explain a business agreement or study environmental requirements. Explore: Corporate law; Environmental law; Intellectual property."
+    },
+    {
+      "id": "PA-00",
+      "name": "Public Administration",
+      "hook": "Runs the town's parks, roads and buses.",
+      "reference": "Public-administration teams help organise public programmes and services. They may work on local parks, transport access, or community needs. Explore: Public policy; Urban governance."
+    },
+    {
+      "id": "ACC-00",
+      "name": "Accounting",
+      "hook": "Keeps track of where every coin goes.",
+      "reference": "Accountants organise and check financial information. A small business might ask them to understand its records and prepare required reports. Explore: Auditing; Tax accounting."
+    },
+    {
+      "id": "BF-00",
+      "name": "Banking & Finance",
+      "hook": "Looks after people's money and keeps it safe.",
+      "reference": "Finance teams help organise money-related services and analyse choices and risks. They may check payments or study investment information. Explore: Investment research; Risk management; Banking operations."
+    },
+    {
+      "id": "ECO-00",
+      "name": "Economics",
+      "hook": "Studies how people spend, save and share.",
+      "reference": "Economists study how people and communities use resources and make choices. They may investigate food prices, jobs, or access to opportunities. Explore: Development economics; Behavioural economics; Economic research."
+    },
+    {
+      "id": "ENG-00",
+      "name": "Engineering",
+      "hook": "Solves problems by building machines and bridges.",
+      "reference": "Engineers use science and design to solve practical problems. They might build a bridge, develop a sensor, or plan solar power. Explore: Robotics; Renewable energy; Structural engineering; Electronics; Materials engineering."
+    },
+    {
+      "id": "TECH-00",
+      "name": "Technology",
+      "hook": "Makes the apps and computers we use every day.",
+      "reference": "Technology teams create and support digital tools. They might build a useful app, protect information, or investigate patterns in data. Explore: Cybersecurity; AI & ML; Data science; Cloud computing; Software development."
+    }
+  ],
+  "topics": [
+    {
+      "id": "RE-01",
+      "name": "Property management",
+      "hook": "Looks after a building, like getting a broken lift fixed.",
+      "reference": "Property managers help look after buildings and shared spaces. In an apartment block, they may arrange repairs, check water supplies, and help residents report a broken lift."
+    },
+    {
+      "id": "RE-02",
+      "name": "Valuation",
+      "hook": "Works out how much a house or shop is worth.",
+      "reference": "Valuers estimate what a property may be worth by studying its size, condition, and location. For example, they compare similar shops before preparing a value estimate."
+    },
+    {
+      "id": "CON-01",
+      "name": "Structural design",
+      "hook": "Plans the strong bones that hold a building up.",
+      "reference": "Structural designers plan the parts that support a building. They work out how beams and columns fit together, like planning a strong frame for a new school."
+    },
+    {
+      "id": "CON-02",
+      "name": "Site management",
+      "hook": "The boss of the building site who keeps everyone safe.",
+      "reference": "Site managers organise people, materials, and safety at a building site. They help teams know what to do next when a local library is being built."
+    },
+    {
+      "id": "RET-01",
+      "name": "Merchandising",
+      "hook": "Decides where things go on the shop shelves.",
+      "reference": "Merchandisers choose which goods a shop displays and how to arrange them. A neighbourhood shop might place school notebooks together so families can find them easily."
+    },
+    {
+      "id": "RET-02",
+      "name": "Store operations",
+      "hook": "Keeps the shop full, tidy and running.",
+      "reference": "Store teams organise stock, bills, and daily shop tasks. They check that a kirana shop has enough items and that customers receive the right purchases."
+    },
+    {
+      "id": "SM-01",
+      "name": "Digital marketing",
+      "hook": "Tells people about things online.",
+      "reference": "Digital marketers help people discover products or services online. They might make a clear post about a local craft shop, explaining what it sells honestly."
+    },
+    {
+      "id": "SM-02",
+      "name": "Market research",
+      "hook": "Asks people what they want, then really listens.",
+      "reference": "Market researchers ask people what they need and study their answers. They might ask families which school-bag features matter before a shop chooses its stock."
+    },
+    {
+      "id": "SM-03",
+      "name": "Sales strategy",
+      "hook": "Helps each customer pick the right thing.",
+      "reference": "Sales planners decide how to explain and offer a product to customers. They might help a bicycle shop show which cycle suits different riders and budgets."
+    },
+    {
+      "id": "BM-01",
+      "name": "Entrepreneurship",
+      "hook": "Turns your own idea into a real business.",
+      "reference": "Entrepreneurs start and organise an idea as a business. Someone might open a tiffin service, plan the menu and costs, and learn what customers need."
+    },
+    {
+      "id": "BM-02",
+      "name": "Human resources",
+      "hook": "Looks after the people at work: hiring, training, helping.",
+      "reference": "Human resources teams help people at work with hiring, training, and workplace questions. They might organise a welcome session for new staff at a local company."
+    },
+    {
+      "id": "BM-03",
+      "name": "Operations",
+      "hook": "Makes sure the everyday work runs smoothly.",
+      "reference": "Operations teams organise daily work so a service runs smoothly. At a tiffin business, they might plan how meals are packed and delivered on time."
+    },
+    {
+      "id": "FAS-01",
+      "name": "Textile design",
+      "hook": "Invents the patterns on cloth.",
+      "reference": "Textile designers create patterns and textures for cloth. They might sketch a new print for a kurta, choosing colours and shapes that work together."
+    },
+    {
+      "id": "FAS-02",
+      "name": "Fashion styling",
+      "hook": "Picks outfits that look great together.",
+      "reference": "Fashion stylists combine clothes and accessories for a purpose. They might help a theatre team choose comfortable outfits that suit each character and scene."
+    },
+    {
+      "id": "GD-01",
+      "name": "Brand design",
+      "hook": "Makes a logo so everyone knows a shop.",
+      "reference": "Brand designers create the visual identity of a business or organisation. They might design a logo and matching packaging for a local bakery so people recognise it."
+    },
+    {
+      "id": "GD-02",
+      "name": "UX design",
+      "hook": "Makes apps easy and fun to use.",
+      "reference": "User experience designers make products easier to use. They might arrange a bus-ticket app so people can find a route and understand the next step."
+    },
+    {
+      "id": "GD-03",
+      "name": "Illustration",
+      "hook": "Draws pictures that tell a story.",
+      "reference": "Illustrators explain ideas through pictures. They might draw a colourful storybook scene or a clear picture showing children how to separate dry and wet waste."
+    },
+    {
+      "id": "MED-01",
+      "name": "Journalism",
+      "hook": "Finds out what happened and tells everyone the truth.",
+      "reference": "Journalists find information, check it, and explain events to the public. A reporter might speak to residents and officials about repairs to a local road."
+    },
+    {
+      "id": "MED-02",
+      "name": "Video production",
+      "hook": "Films and edits videos.",
+      "reference": "Video teams plan, film, and edit moving pictures. They might create a short film about a school science fair, combining clear sound with useful scenes."
+    },
+    {
+      "id": "MED-03",
+      "name": "Public relations",
+      "hook": "Helps a group talk clearly to the public.",
+      "reference": "Public relations teams help organisations communicate with people. They might prepare clear information about a museum opening and answer visitors’ questions about the new exhibition."
+    },
+    {
+      "id": "LOG-01",
+      "name": "Supply chain",
+      "hook": "Plans the journey from the factory to the shop.",
+      "reference": "Supply-chain teams plan how goods move from makers to users. They might organise the journey of school notebooks from a factory to shops in different towns."
+    },
+    {
+      "id": "LOG-02",
+      "name": "Warehousing",
+      "hook": "Keeps a giant room full of boxes in order.",
+      "reference": "Warehouse teams store goods and keep track of where they are. They might sort boxes of books so the correct order can be packed and sent."
+    },
+    {
+      "id": "AUTO-01",
+      "name": "Electric vehicles",
+      "hook": "Builds cars and buses that run on batteries.",
+      "reference": "Electric-vehicle teams work on vehicles powered by batteries and electric motors. They might improve an electric bus so it can carry people reliably around a city."
+    },
+    {
+      "id": "AUTO-02",
+      "name": "Vehicle design",
+      "hook": "Draws how a new car or bus will look and work.",
+      "reference": "Vehicle designers plan how vehicles look and work. They consider comfort and safety, such as how a bus doorway can be easier for passengers to use."
+    },
+    {
+      "id": "AUTO-03",
+      "name": "Manufacturing",
+      "hook": "Builds things in a factory, step by step.",
+      "reference": "Manufacturing teams turn designs into products using organised processes and machines. At a vehicle factory, they assemble parts and check that each stage meets quality requirements."
+    },
+    {
+      "id": "AV-01",
+      "name": "Airport operations",
+      "hook": "Keeps a busy airport running safely.",
+      "reference": "Airport operations teams coordinate daily airport activities. They help gates, baggage areas, and ground services work together so travellers can move through the airport safely."
+    },
+    {
+      "id": "AV-02",
+      "name": "Airline planning",
+      "hook": "Decides where and when planes fly.",
+      "reference": "Airline planners study routes, schedules, and available aircraft. They might work out when flights between two Indian cities could operate and what resources are needed."
+    },
+    {
+      "id": "HC-01",
+      "name": "Public health",
+      "hook": "Keeps a whole town healthy, with handwashing and vaccines.",
+      "reference": "Public-health teams help whole communities stay healthier. They may explain handwashing, study local health needs, or help organise vaccination programmes with trained healthcare workers."
+    },
+    {
+      "id": "HC-02",
+      "name": "Medical imaging",
+      "hook": "Takes pictures of the inside of your body.",
+      "reference": "Medical-imaging professionals help create pictures of the inside of the body using specialised equipment. In a hospital, these images can help qualified clinicians understand a patient’s condition."
+    },
+    {
+      "id": "HC-03",
+      "name": "Hospital management",
+      "hook": "Runs the hospital so doctors can help patients.",
+      "reference": "Hospital managers organise services, supplies, and schedules. They might help a hospital plan appointment desks and equipment so staff can support patients more smoothly."
+    },
+    {
+      "id": "PSY-01",
+      "name": "Counselling",
+      "hook": "Listens and helps when you feel worried or sad.",
+      "reference": "Counsellors help people talk through feelings and difficulties with trained support. A school counsellor might help a child explore ways to cope with worry about changes."
+    },
+    {
+      "id": "PSY-02",
+      "name": "Cognitive psychology",
+      "hook": "Studies how we think, remember and pay attention.",
+      "reference": "Cognitive psychologists study how people think, remember, and pay attention. They might explore why pictures help some learners remember a new idea more easily than words alone."
+    },
+    {
+      "id": "BIO-01",
+      "name": "Genetics",
+      "hook": "Studies how children get traits from their parents.",
+      "reference": "Genetics researchers study inherited information in living things. They may investigate how traits pass between generations, helping us understand plants, animals, and people more clearly."
+    },
+    {
+      "id": "BIO-02",
+      "name": "Food biotechnology",
+      "hook": "Uses helpful microbes to make food like curd.",
+      "reference": "Food-biotechnology teams use knowledge of living things in food processes. They might study helpful microbes used in fermentation and ways to improve food quality and safety."
+    },
+    {
+      "id": "BIO-03",
+      "name": "Bioinformatics",
+      "hook": "Uses computers to solve puzzles about living things.",
+      "reference": "Bioinformatics combines biology with computing to study large sets of information. A researcher might use a computer to compare genetic data and look for useful patterns."
+    },
+    {
+      "id": "EDU-01",
+      "name": "Teaching",
+      "hook": "Helps children learn in class.",
+      "reference": "Teachers help learners understand ideas and practise skills. A primary-school teacher might use bottle caps to explain counting, then try another example when someone needs help."
+    },
+    {
+      "id": "EDU-02",
+      "name": "Curriculum design",
+      "hook": "Plans what you learn, and in what order.",
+      "reference": "Curriculum designers plan what learners study and in what order. They might organise science lessons so children explore plants before learning how different habitats work."
+    },
+    {
+      "id": "LAW-01",
+      "name": "Corporate law",
+      "hook": "Helps businesses follow the rules.",
+      "reference": "Corporate lawyers help businesses understand legal rules and agreements. They might explain a contract so a company understands its responsibilities before making a business arrangement."
+    },
+    {
+      "id": "LAW-02",
+      "name": "Environmental law",
+      "hook": "Uses rules to protect rivers, forests and air.",
+      "reference": "Environmental-law professionals work with rules that protect our surroundings. They might study whether a factory follows requirements intended to reduce pollution in a nearby river."
+    },
+    {
+      "id": "LAW-03",
+      "name": "Intellectual property",
+      "hook": "Stops people copying someone else's invention or story.",
+      "reference": "Intellectual-property professionals work with rights connected to inventions and creative work. They might help a creator understand protection for an original design or a written story."
+    },
+    {
+      "id": "PA-01",
+      "name": "Public policy",
+      "hook": "Plans new rules to fix a town's problems.",
+      "reference": "Public-policy teams study community problems and possible government responses. They might compare ideas for helping more children reach school, using evidence and listening to people."
+    },
+    {
+      "id": "PA-02",
+      "name": "Urban governance",
+      "hook": "Runs a city: rubbish, parks and roads.",
+      "reference": "Urban-governance teams help organise how towns and cities are managed. They may work on local services such as waste collection, public parks, and neighbourhood roads."
+    },
+    {
+      "id": "ACC-01",
+      "name": "Auditing",
+      "hook": "Checks that money records tell the truth.",
+      "reference": "Auditors examine records and evidence to check whether information is reliable. They might compare a school organisation’s spending records with bills and explain what they find."
+    },
+    {
+      "id": "ACC-02",
+      "name": "Tax accounting",
+      "hook": "Works out the tax that people and shops must pay.",
+      "reference": "Tax accountants help people and organisations calculate and report taxes under applicable rules. A small business may ask them to organise records for its tax return."
+    },
+    {
+      "id": "BF-01",
+      "name": "Investment research",
+      "hook": "Studies businesses to see if they are a good choice.",
+      "reference": "Investment researchers study businesses and other investments to understand possible benefits and risks. They compare information carefully; research cannot promise that an investment will make money."
+    },
+    {
+      "id": "BF-02",
+      "name": "Risk management",
+      "hook": "Spots what could go wrong and stops it.",
+      "reference": "Risk managers think about what could go wrong and how to reduce harm. A bank might ask them to examine problems that could affect its services."
+    },
+    {
+      "id": "BF-03",
+      "name": "Banking operations",
+      "hook": "Makes sure money reaches the right place.",
+      "reference": "Banking operations teams help everyday banking processes work accurately. They might check account records and help resolve a payment that did not reach the expected destination."
+    },
+    {
+      "id": "ECO-01",
+      "name": "Development economics",
+      "hook": "Finds ways to help poorer places grow.",
+      "reference": "Development economists study ways communities can improve living conditions and opportunities. They might explore how better transport affects access to schools and work in a district."
+    },
+    {
+      "id": "ECO-02",
+      "name": "Behavioural economics",
+      "hook": "Studies why people choose what they buy.",
+      "reference": "Behavioural economists study how people make choices about money and resources. They might investigate whether a clear reminder helps families remember to save for a planned expense."
+    },
+    {
+      "id": "ECO-03",
+      "name": "Economic research",
+      "hook": "Studies prices and jobs to spot patterns.",
+      "reference": "Economic researchers study information about prices, jobs, production, and spending. They might compare food-price changes across towns and explain patterns without assuming every family is affected equally."
+    },
+    {
+      "id": "ENG-01",
+      "name": "Robotics",
+      "hook": "Builds robots that move and help.",
+      "reference": "Robotics teams design machines that sense, move, or perform tasks. They might build a robot that sorts objects in a factory, combining mechanics, electronics, and programming."
+    },
+    {
+      "id": "ENG-02",
+      "name": "Renewable energy",
+      "hook": "Makes power from sunshine and wind.",
+      "reference": "Renewable-energy engineers work with energy sources such as sunlight and wind. They might plan a rooftop solar system and check how much electricity it could produce."
+    },
+    {
+      "id": "ENG-03",
+      "name": "Structural engineering",
+      "hook": "Makes sure bridges and buildings don't fall down.",
+      "reference": "Structural engineers study how structures carry loads and remain stable. They might help design a bridge across a river, considering the forces the bridge must withstand."
+    },
+    {
+      "id": "ENG-04",
+      "name": "Electronics",
+      "hook": "Designs the tiny circuits inside gadgets.",
+      "reference": "Electronics engineers design circuits and devices that use electrical signals. They might develop a sensor that helps measure water levels in a storage tank at school."
+    },
+    {
+      "id": "ENG-05",
+      "name": "Materials engineering",
+      "hook": "Finds the best stuff to make things from.",
+      "reference": "Materials engineers study what things are made from and how they behave. They might compare materials to find a suitable combination of strength and lightness for a product."
+    },
+    {
+      "id": "TECH-01",
+      "name": "Cybersecurity",
+      "hook": "The police of the internet.",
+      "reference": "Cybersecurity teams help protect computers, accounts, and information from digital threats. They might help a school secure its website and teach staff how to recognise suspicious messages."
+    },
+    {
+      "id": "TECH-02",
+      "name": "AI & ML",
+      "hook": "Teaches computers to learn from examples.",
+      "reference": "Artificial intelligence and machine learning help computers find patterns in examples. A team might build a tool that sorts pictures, then check the mistakes it makes."
+    },
+    {
+      "id": "TECH-03",
+      "name": "Data science",
+      "hook": "Finds answers hidden in lots of numbers.",
+      "reference": "Data scientists use information to investigate questions. They might study bus-use records to understand busy times, checking data quality before suggesting changes to a timetable."
+    },
+    {
+      "id": "TECH-04",
+      "name": "Cloud computing",
+      "hook": "Keeps your files online so you can open them anywhere.",
+      "reference": "Cloud computing lets people use computing services through a network such as the internet. A school might store shared documents online so authorised staff can open them on different devices."
+    },
+    {
+      "id": "TECH-05",
+      "name": "Software development",
+      "hook": "Writes the code that makes apps work.",
+      "reference": "Software developers create and improve computer programs. They might build a school timetable app, test its buttons and reminders, and fix problems reported by users."
+    }
+  ],
+  "public_cards": [
+    [
+      "UNI-00",
+      "University",
+      "A university is a place for advanced learning and research. Students explore subjects, practise skills, and learn from teachers and one another. Hear the short hook; collect 1 LT."
+    ],
+    [
+      "RES-00",
+      "Research Centre",
+      "Researchers ask questions, gather evidence, and test ideas. An Indian research team might study crops, materials, or space. Different centres investigate different questions. Hear the short hook; collect 1 LT."
+    ],
+    [
+      "WORK-00",
+      "Workplace",
+      "A workplace brings people together to provide goods or services. An office or factory may include designers, technicians, accountants, and many other roles. Hear the short hook; collect 1 LT."
+    ],
+    [
+      "TRAIN-00",
+      "Training Institute",
+      "Training institutes help people practise particular skills. An ITI, for example, offers vocational training in trades; courses and routes vary. Hear the short hook; collect 1 LT."
+    ],
+    [
+      "GUIDE-00",
+      "Career Guidance",
+      "Career guides help people explore interests, abilities, and possible learning paths. A child can ask about many careers; nobody needs to decide their whole future today. Hear the short hook, then choose any main career card."
+    ],
+    [
+      "JOB-00",
+      "Job Help Centre",
+      "Job-support services help people find information about work and applications. They can offer guidance, but no service can promise everyone a job. Hear the short hook, then choose any main career card."
+    ]
+  ],
+  "chance": [
+    [
+      "S01",
+      "Mystery parcel",
+      "Roll one die. On 1–2 collect 1 LT; on 3–4 collect 2 LT; on 5–6 collect 3 LT.",
+      "Resolve once; do not reroll or add modifiers."
+    ],
+    [
+      "S02",
+      "Festival surprise",
+      "Roll one die. On 1–3 collect 1 LT; on 4–6 collect 3 LT.",
+      "Bank pays; nothing is wagered."
+    ],
+    [
+      "S03",
+      "Choose your bonus",
+      "Take 2 LT for sure, or roll: 1–3 gives 1 LT, 4–6 gives 3 LT.",
+      "Choose before rolling; one roll only."
+    ],
+    [
+      "S04",
+      "Tiny treasure",
+      "Collect 2 LT.",
+      "Bank pays."
+    ],
+    [
+      "S05",
+      "Helpful idea",
+      "Collect 1 LT and choose a main career hook to hear.",
+      "Hook may score if new; no hosting reward or purchase."
+    ],
+    [
+      "S06",
+      "Power delivery",
+      "Draw one Power card.",
+      "Apply the hand limit of two."
+    ],
+    [
+      "S07",
+      "Workshop gift",
+      "Draw one Power card.",
+      "Apply the hand limit of two."
+    ],
+    [
+      "S08",
+      "Pocket surprise",
+      "Roll: 1–3 collect 2 LT; 4–6 draw one Power card.",
+      "Bank pays or draw, never both."
+    ],
+    [
+      "S09",
+      "Free choice visit",
+      "Travel to any career space and resolve it.",
+      "Teleport: no Launch payment. Normal career visit; no further Chance draw."
+    ],
+    [
+      "S10",
+      "Next discovery",
+      "Advance to the next career and resolve it.",
+      "Forward Launch crossing pays 2 LT once."
+    ],
+    [
+      "S11",
+      "Learning trip",
+      "Advance to the next institution and resolve it.",
+      "Forward Launch crossing pays normally."
+    ],
+    [
+      "S12",
+      "New starting point",
+      "Advance to Learning Launch. Collect 2 LT once and choose a main hook.",
+      "Do not collect 4 LT."
+    ],
+    [
+      "S13",
+      "Short detour",
+      "Move back 2 spaces and resolve the destination.",
+      "No Launch payment. A Shield may cancel the movement; stay put with no substitute landing action."
+    ],
+    [
+      "S14",
+      "Paint spill",
+      "Pay up to 1 LT to the bank.",
+      "A Shield may cancel it. No debt."
+    ],
+    [
+      "S15",
+      "Lost supplies",
+      "Pay up to 2 LT to the bank.",
+      "A Shield may cancel it. No debt."
+    ],
+    [
+      "S16",
+      "Go to Jail",
+      "Move directly to Jail at 11 and end your turn.",
+      "No Launch reward on transfer. Shield may block; then stay on this space and continue to end action."
+    ],
+    [
+      "S17",
+      "Jail mix-up",
+      "Move directly to Jail at 11 and end your turn.",
+      "Same as S16; no crime or real-world allegation implied."
+    ],
+    [
+      "S18",
+      "Community grant",
+      "Every player, including jailed players, collects 1 LT.",
+      "Bank pays each player once."
+    ],
+    [
+      "S19",
+      "Share a boost",
+      "Choose another player; you each collect 1 LT.",
+      "Bank pays; jailed players are eligible."
+    ],
+    [
+      "S20",
+      "Second wind",
+      "If you have 0–2 LT collect 3 LT; otherwise collect 1 LT.",
+      "Check balance when resolving this card."
+    ],
+    [
+      "S21",
+      "Unexpected challenge",
+      "Draw and resolve one Challenge card.",
+      "The one-challenge-per-active-turn limit applies; if already used, collect 1 LT instead."
+    ],
+    [
+      "S22",
+      "New topic grant",
+      "Your end-action unlock this turn costs 1 LT instead of 2.",
+      "Only if you host an eligible career; otherwise collect 1 LT immediately. No automatic unlock, no stored discount."
+    ],
+    [
+      "S23",
+      "Choose a direction",
+      "Move forward 2 or backward 2, then resolve the destination.",
+      "Choose before moving. Forward crossing pays Launch, backward does not; no new Chance draw at destination."
+    ],
+    [
+      "S24",
+      "Celebration",
+      "Collect 1 LT and share or point to a favourite discovery if you wish.",
+      "Reward does not depend on speaking; no star for sharing."
+    ]
+  ],
+  "challenges": [
+    [
+      "C01",
+      "Logo doodle",
+      "Graphic Design",
+      "Draw a shop logo using a circle and a line.",
+      "Both shapes appear; no artistic judgement.",
+      "Point to a circle and a line drawn by a helper.",
+      "Any logo with both shapes."
+    ],
+    [
+      "C02",
+      "Pack a lunch",
+      "Logistics",
+      "Put these steps in order: deliver, pack, label.",
+      "All three are in the stated order.",
+      "Point to the three printed words/pictures in order.",
+      "Pack, label, deliver."
+    ],
+    [
+      "C03",
+      "Robot moves",
+      "Engineering",
+      "Show a robot doing two different actions.",
+      "Two distinct actions are shown or described.",
+      "Describe or point to two actions such as turn and lift.",
+      "Any two different actions; safe seated movement is enough."
+    ],
+    [
+      "C04",
+      "School app",
+      "Technology",
+      "Draw two buttons for a school app.",
+      "Two buttons have different stated purposes.",
+      "Name or point to two buttons a helper draws.",
+      "Examples: timetable and homework."
+    ],
+    [
+      "C05",
+      "Shop shelf",
+      "Retail",
+      "Sort apple, notebook, banana, pencil into food and stationery.",
+      "All four items are grouped correctly.",
+      "Point to the printed items; a helper moves them.",
+      "Food: apple, banana. Stationery: notebook, pencil."
+    ],
+    [
+      "C06",
+      "Building frame",
+      "Construction",
+      "Draw a roof resting on two supports.",
+      "One roof and two supporting shapes appear.",
+      "Select the picture with one roof and two supports from helper sketches.",
+      "A recognisable roof and two supports; not an engineering safety test."
+    ],
+    [
+      "C07",
+      "News headline",
+      "Media",
+      "Give a short headline for a school opening a library.",
+      "Headline mentions a school and a library opening.",
+      "Choose between “School opens library” and “Train arrives”.",
+      "School opens library, or equivalent."
+    ],
+    [
+      "C08",
+      "Fabric pattern",
+      "Fashion",
+      "Complete the pattern: dot, stripe, dot, stripe, __.",
+      "Choose or draw dot.",
+      "Point to a dot rather than drawing.",
+      "Dot."
+    ],
+    [
+      "C09",
+      "Clinic desk",
+      "Healthcare",
+      "Match a thermometer to temperature or distance.",
+      "Choose temperature.",
+      "Point to the temperature picture/word.",
+      "Temperature; do not perform a medical procedure."
+    ],
+    [
+      "C10",
+      "Helpful listener",
+      "Psychology",
+      "Choose a helpful response: “I can listen” or “Stop talking”.",
+      "Choose I can listen.",
+      "Point to the matching speech bubble.",
+      "I can listen; no personal disclosure required."
+    ],
+    [
+      "C11",
+      "Teach a shape",
+      "Education",
+      "Explain or point out what makes a triangle.",
+      "Identify three sides.",
+      "Point to a three-sided shape from triangle/circle/square.",
+      "Three sides."
+    ],
+    [
+      "C12",
+      "Protect the park",
+      "Law",
+      "Choose the sign for protecting a park: use bins or litter here.",
+      "Choose use bins.",
+      "Point to the bin picture.",
+      "Use bins; this is a game example, not legal advice."
+    ],
+    [
+      "C13",
+      "Public service",
+      "Public Administration",
+      "Match streetlights to public services or clothing design.",
+      "Choose public services.",
+      "Point to the matching label/picture.",
+      "Public services."
+    ],
+    [
+      "C14",
+      "Check the total",
+      "Accounting",
+      "A shop sells items for 2 and 3 tokens. Find the total.",
+      "Answer 5 using tokens or words.",
+      "Count two pieces and three pieces with a helper.",
+      "5."
+    ],
+    [
+      "C15",
+      "Keep a budget",
+      "Banking & Finance",
+      "You have 5 tokens and spend 2. Show what remains.",
+      "Answer 3.",
+      "Move two pieces away from a group of five.",
+      "3."
+    ],
+    [
+      "C16",
+      "Compare prices",
+      "Economics",
+      "Which costs less: a snack at 2 tokens or the same snack at 4?",
+      "Choose 2 tokens.",
+      "Point to the smaller printed token group.",
+      "2 tokens; fictional prices."
+    ],
+    [
+      "C17",
+      "Battery bus",
+      "Automotive",
+      "Choose what powers an electric bus motor: battery energy or crayons.",
+      "Choose battery energy.",
+      "Point to the battery icon.",
+      "Battery energy."
+    ],
+    [
+      "C18",
+      "Airport clue",
+      "Aviation Management",
+      "Choose the team that plans flight timetables: airline planning or textile design.",
+      "Choose airline planning.",
+      "Point to the timetable and aeroplane picture.",
+      "Airline planning."
+    ],
+    [
+      "C19",
+      "Building care",
+      "Real Estate",
+      "A lift needs repair. Choose property manager or video editor to arrange it.",
+      "Choose property manager.",
+      "Point to the building-care picture.",
+      "Property manager arranges repair; trained technicians perform it."
+    ],
+    [
+      "C20",
+      "Helpful microbe",
+      "Biotechnology",
+      "Choose a food linked to fermentation: curd or a steel spoon.",
+      "Choose curd.",
+      "Point to the curd picture.",
+      "Curd; an adult can explain that helpful microbes are involved."
+    ],
+    [
+      "C21",
+      "Team poster",
+      "Sales & Marketing",
+      "ALL PLAY: draw or point out one item a bicycle-shop poster should show.",
+      "Each participant includes a bicycle, shop name, price, or opening time.",
+      "Point to one of those four printed options.",
+      "Each valid participant earns their own success reward."
+    ],
+    [
+      "C22",
+      "Team jobs",
+      "Business Management",
+      "ALL PLAY: choose a useful role for a school fair: organiser, maker, helper, or designer.",
+      "Each participant chooses a listed role and a matching action.",
+      "Point to pairs: organiser/plans, maker/makes, helper/helps, designer/designs.",
+      "Any listed matched pair."
+    ],
+    [
+      "C23",
+      "Tool detectives",
+      "Engineering",
+      "ALL PLAY: match a camera to taking pictures and a ruler to measuring length.",
+      "Each participant makes both matches.",
+      "Point to the two matching picture pairs.",
+      "Camera/pictures; ruler/length."
+    ],
+    [
+      "C24",
+      "App detectives",
+      "Technology",
+      "ALL PLAY: choose the safer password habit: keep it private or announce it.",
+      "Each participant chooses keep it private.",
+      "Point to a closed-lock picture.",
+      "Keep it private; never ask children for actual passwords."
+    ]
+  ],
+  "powers": [
+    [
+      "P01",
+      "P02",
+      "P03",
+      "Shield",
+      "Play immediately before your own Jail transfer, your own token expense from a board space or Chance card, or your own backward movement from a Chance card. Cancel that one effect. For a Jail board landing, stay on 31 and proceed to end action.",
+      "Cannot undo completed effects, cancel voluntary purchases, protect others, or stop backward movement chosen voluntarily under S23."
+    ],
+    [
+      "P04",
+      "P05",
+      "P06",
+      "Boost",
+      "After choosing your movement distance but before moving, add or subtract 1. Minimum distance 1. Resolve the new destination normally.",
+      "Only the ordinary two-dice movement, not escapes, reward rolls, or Chance movement. A released player may use it on their normal movement if they have not used another Power that turn."
+    ],
+    [
+      "P07",
+      "P08",
+      "P09",
+      "Escape Pass",
+      "At the start of a jailed turn, discard to leave immediately, then roll and move normally.",
+      "Not used on entry. Choose this instead of paying or attempting an escape; only one release method per turn."
+    ],
+    [
+      "P10",
+      "P11",
+      "P12",
+      "Explorer Pass",
+      "As your end action, choose any main career or unlocked topic and hear its quick hook. Record it if new.",
+      "No movement, hosting payment, acquisition, unlock, or bonus challenge. Replaces the usual unlock/return end action."
+    ]
+  ],
+  "cases": [
+    [
+      "Roll 2 and 5",
+      "Choose 2, 5 or 7; no reroll."
+    ],
+    [
+      "Roll 4 and 4",
+      "Choose 4 or 8; no doubles reward."
+    ],
+    [
+      "Die falls off table",
+      "Reroll only that die before choosing."
+    ],
+    [
+      "Die is tilted",
+      "Reroll only the unreadable die."
+    ],
+    [
+      "Player moves to wrong space",
+      "Correct before resolving; do not keep rewards from the wrong landing."
+    ],
+    [
+      "Move crosses Launch",
+      "Collect 2 LT once for that crossing."
+    ],
+    [
+      "Exactly reach Launch forward",
+      "Collect 2 LT, not 4, and choose a main hook."
+    ],
+    [
+      "Reach Launch backward",
+      "No allowance; main hook still allowed."
+    ],
+    [
+      "Teleport across Launch",
+      "No allowance."
+    ],
+    [
+      "Dice crossing then Jail transfer",
+      "Keep the legitimate earlier 2 LT; no extra allowance on transfer."
+    ],
+    [
+      "Chance moves to Chance",
+      "Do not draw again; take normal end action."
+    ],
+    [
+      "Chance moves to Challenge",
+      "Use a Challenge if budget available; otherwise take 1 LT."
+    ],
+    [
+      "Chance moves to 31",
+      "Apply Jail; Shield can block."
+    ],
+    [
+      "Two pawns share a space",
+      "No interaction unless the space says so."
+    ],
+    [
+      "Boost applied to 1 with minus 1",
+      "Distance stays 1."
+    ],
+    [
+      "Boost requested after landing",
+      "Too late; keep the card."
+    ],
+    [
+      "Unowned career with 2 LT",
+      "Cannot host; hook and bonus still happen."
+    ],
+    [
+      "Reward later raises balance to 3",
+      "Hosting window has passed; wait for a later landing."
+    ],
+    [
+      "Player declines hosting",
+      "No auction; career remains unhosted."
+    ],
+    [
+      "New host on current landing",
+      "No hosting reward to self."
+    ],
+    [
+      "Visitor at owned career",
+      "Bank pays existing host 1 LT; visitor pays zero."
+    ],
+    [
+      "Visitor repeats a hook",
+      "No new star; ordinary bonus and host reward still apply."
+    ],
+    [
+      "Remote hook at service",
+      "May score new main card; no hosting or landing bonus."
+    ],
+    [
+      "Topic hook chosen",
+      "Only its own topic ID counts, not parent."
+    ],
+    [
+      "Fifth new topic",
+      "Record interest but add zero Topic Stars."
+    ],
+    [
+      "Same card returned and unlocked again",
+      "No second star for the same player."
+    ],
+    [
+      "Unlock without parent",
+      "Not allowed."
+    ],
+    [
+      "All topics already open",
+      "Choose another eligible parent or a different end action."
+    ],
+    [
+      "Host then unlock same turn",
+      "Allowed with sufficient tokens."
+    ],
+    [
+      "Return a career with three topics",
+      "Refund 2 + 3 = 5 LT; return all four cards."
+    ],
+    [
+      "Return then unlock",
+      "Not allowed: one end action."
+    ],
+    [
+      "Player wants to lend tokens",
+      "No player loans or trades."
+    ],
+    [
+      "Player has zero tokens on expense",
+      "Pay zero, with no debt."
+    ],
+    [
+      "Player has 1 LT on S15",
+      "Pay 1, waive remainder."
+    ],
+    [
+      "Bank lacks physical pieces",
+      "Make change or use ledger; promised rewards remain valid."
+    ],
+    [
+      "Challenge pass",
+      "Collect 1 LT in normal play; no shame or Jail."
+    ],
+    [
+      "Challenge succeeds with help",
+      "Collect 2 LT; helper gets no extra reward."
+    ],
+    [
+      "Challenge times out",
+      "Collect 1 LT; move on."
+    ],
+    [
+      "Ambiguous valid response",
+      "Award success, log wording for revision."
+    ],
+    [
+      "All Play in two-player game",
+      "Both participate once; individual 2/1 rewards."
+    ],
+    [
+      "All Play while jailed",
+      "May participate; detention status stays unchanged."
+    ],
+    [
+      "Escape draws All Play",
+      "Treat as solo escape with no token rewards."
+    ],
+    [
+      "Escape challenge then career bonus",
+      "Challenge budget already used; take 1 LT."
+    ],
+    [
+      "Ordinary visit to 11",
+      "Just Visiting; collect 1 LT."
+    ],
+    [
+      "Sent to Jail at 11",
+      "In Jail; no visitor reward or end action."
+    ],
+    [
+      "Shield blocks Jail at 31",
+      "Remain at 31, no substitute landing reward; end action allowed."
+    ],
+    [
+      "Shield blocks S16",
+      "Remain on Chance space; no new draw; end action allowed."
+    ],
+    [
+      "Shield used earlier this turn",
+      "Cannot also use another Power this turn."
+    ],
+    [
+      "Escape Pass used on entry",
+      "Not allowed; use it at next jailed-turn start."
+    ],
+    [
+      "Cannot afford bail",
+      "Choose free die or challenge route."
+    ],
+    [
+      "Escape die 4–6",
+      "Release then roll both movement dice fresh."
+    ],
+    [
+      "Escape die 1–3",
+      "Stay, add Wait, end turn."
+    ],
+    [
+      "Failed die then request bail",
+      "Not allowed this turn."
+    ],
+    [
+      "Wait marker at turn start",
+      "Automatic free release then ordinary movement."
+    ],
+    [
+      "Released and detained again",
+      "New detention, clear Wait; new limit begins."
+    ],
+    [
+      "Jailed at game end",
+      "Score normally; no deduction."
+    ],
+    [
+      "Power hand reaches three",
+      "Choose one to discard; cannot play to evade cap."
+    ],
+    [
+      "Empty Power deck with discard",
+      "Shuffle discard, draw."
+    ],
+    [
+      "No Power available anywhere",
+      "Receive 1 LT instead."
+    ],
+    [
+      "Shield against chosen S23 backward option",
+      "Not allowed; it was voluntary."
+    ],
+    [
+      "Shield against imposed S13 setback",
+      "Allowed before movement."
+    ],
+    [
+      "Explorer Pass remotely reveals locked topic",
+      "Not allowed; choose a main or unlocked topic."
+    ],
+    [
+      "Explorer Pass after unlock",
+      "Not allowed; both are end actions."
+    ],
+    [
+      "S22 but no eligible topic",
+      "Collect 1 LT immediately."
+    ],
+    [
+      "S22 with eligible topic but player declines",
+      "Discount expires at turn end; no compensation."
+    ],
+    [
+      "12 stars midway through round",
+      "Finish fixed round, not one extra turn each."
+    ],
+    [
+      "12 stars by last player",
+      "Finish this turn; then score."
+    ],
+    [
+      "Tie at end",
+      "Share win; ignore cash."
+    ],
+    [
+      "Challenge rewards accidentally change star count",
+      "Correct score; only eligible hook discoveries score."
+    ],
+    [
+      "Rules disagreement lasts over 30 seconds",
+      "Facilitator applies written rule; unresolved challenge judgement uses the generous success rule. Log issue without changing the rules for the rest of the session."
+    ]
+  ],
+  "sources": [
+    [
+      "R1",
+      "Monopoly Classic G0009",
+      "Hasbro, 2025 instruction file",
+      "https://assets-us-01.kc-usercontent.com/500e0a65-283d-00ef-33b2-7f1f20488fe2/12890f7d-e57c-47f5-9d25-288b2fa5c397/G0009GA01_INST_MONOPOLY_CLASSIC_REFRESH_FAR.pdf",
+      "Jail separates an ordinary visit from detention, ends the arrival turn, and provides several release routes.",
+      "Use a clearly marked jail and escape choices. Shorten the detention window; do not import multi-turn inactivity, debt or bankruptcy."
+    ],
+    [
+      "R2",
+      "UNO HPP33",
+      "Mattel physical card-game instructions; do not substitute app variants",
+      "https://service.mattel.com/instruction_sheets/HPP33-Eng.pdf",
+      "Special cards have explicit effects and a challenge has defined consequences.",
+      "Use recognisable Power cards with exact timing. Avoid penalty stacking, hidden house rules, and unlimited reaction chains."
+    ],
+    [
+      "R3",
+      "The Game of Life Junior E6678",
+      "Hasbro junior edition",
+      "https://instructions.hasbro.com/en-gb/instruction/the-game-of-life-junior-board-game-for-kids-ages-5-and-up",
+      "Action cards ask for playful activity and can change game resources.",
+      "Connect a brief activity to work, with a small immediate reward. Do not turn every activity into a knowledge test."
+    ],
+    [
+      "R4",
+      "Ticket to Ride First Journey",
+      "Days of Wonder rules, European edition",
+      "https://cdn.svc.asmodee.net/production-daysofwonder/uploads/2024/11/720027-T2REFJ-rules-EN.pdf",
+      "The game gives players a visible goal of completing six tickets.",
+      "Use a visible star goal and finite finish. A separate mission deck is deferred because it adds another thing to track."
+    ],
+    [
+      "R5",
+      "Junior Pictionary DWV65",
+      "Mattel 2016 instructions",
+      "https://service.mattel.com/instruction_sheets/dwv65-eng.pdf",
+      "Timed drawing and All Play rounds give several players something to do.",
+      "Use short drawing/acting challenges and occasional shared tasks. Provide equivalent pointing or matching options; reward completion rather than artistic quality."
+    ],
+    [
+      "R6",
+      "Guess Who Classic C2124",
+      "Hasbro classic product and instructions page",
+      "https://instructions.hasbro.com/en-nz/instruction/Guess-Who--Classic-Game",
+      "Players narrow a mystery using yes/no questions.",
+      "Use four-option career clues rather than memorisation. Do not import a wrong-guess elimination rule."
+    ],
+    [
+      "R7",
+      "Sushi Go",
+      "Gamewright original game product page",
+      "https://www.gamewright.com/product/Sushi-Go",
+      "Pick-and-pass choices and collections create changing opportunities.",
+      "Borrow the principle of a small visible choice. Defer full hand drafting and complex set scoring in this already multi-component prototype."
+    ],
+    [
+      "R8",
+      "CATAN Junior second edition",
+      "Publisher rules and product overview",
+      "https://www.catan.com/sites/default/files/2026-03/catan_junior_rules_2ndEd_2600316.pdf",
+      "A simplified resource economy supports building choices and immediate Coco effects.",
+      "Retain one simple token currency and limited upgrades. Do not add five resource types, trading ratios or another production subsystem."
+    ],
+    [
+      "R9",
+      "Sorry",
+      "Hasbro instructions and slide guidance",
+      "https://instructions.hasbro.com/en-us/instruction/sorry-game",
+      "Movement cards and slides create sudden board changes.",
+      "Use forward jumps and small setbacks. Avoid repeatedly sending a chosen opponent back to start; positional sharing stays harmless."
+    ],
+    [
+      "R10",
+      "Chutes and Ladders",
+      "Hasbro product and instruction page",
+      "https://instructions.hasbro.com/en-au/instruction/chutes-and-ladders-game",
+      "Landing on special positions creates sudden upward or downward movement.",
+      "Use surprise movement sparingly and add destination choice so luck is not the only player input."
+    ]
+  ]
+}
