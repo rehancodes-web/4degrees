@@ -82,7 +82,7 @@ Sources: [Monopoly (Wikipedia)](https://en.wikipedia.org/wiki/Monopoly_(game)), 
 - Quiz-card style: the task side is read out to the player; the reader's side has the answer, what counts, and the reward. Kept in a box with the task side forward, like quiz-game cards.
 
 ### Money (Learning Tokens)
-- Paper notes in two values, 1 LT and 5 LT, each in its own colour, value printed large in all four corners, the logo in the middle. 100 × 1 LT and 20 × 5 LT.
+- Paper notes in four values, 1, 2, 5 and 10 LT, printed in black and white only. Each value has its own shade and pattern (1 white, 2 light grey with dots, 5 mid grey with stripes, 10 black), the value large in the corners and the middle, a thermometer that fills up with the value, and the 4° logo on the back. 36 × 1, 36 × 2, 36 × 5 and 12 × 10 LT, 85 × 42 mm.
 
 ### Pawns
 - Five stand-up character pawns in five colours, each a different child, lettered A–E.
